@@ -1,0 +1,17 @@
+# Python virtual environment
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Node modules
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+.zencoder/
